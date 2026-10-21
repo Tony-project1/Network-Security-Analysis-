@@ -92,7 +92,6 @@ To display both queries and responses:
 dns.flags.response == 0 || dns.flags.response == 1
 ```
 
-The original document used `dns.flags.response == 0 && dns.flags.response == 1`. This expression was corrected because a single packet cannot simultaneously satisfy both conditions.
 
 ### 5. Inspect TCP analysis events
 
