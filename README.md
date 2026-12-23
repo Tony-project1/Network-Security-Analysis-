@@ -144,7 +144,7 @@ The project scenario highlighted limited network visibility as a potential secur
 However, the supplied document does not provide sufficient packet-level evidence to confirm:
 
 - Unauthorized access or malicious login activity.
-- A successful cyberattack.
+- A successful cyber attack.
 - Data exfiltration or a customer financial data breach.
 - Malicious DNS requests or confirmed command-and-control communications.
 - Specific malicious IP addresses or compromised devices.
