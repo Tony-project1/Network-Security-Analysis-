@@ -26,7 +26,7 @@ The project objectives were to:
 - Inspect HTTP GET and POST requests.
 - Recommend improvements to network security monitoring and incident investigation.
 
-The project document does not establish that a successful attack or data breach occurred.
+
 
 ## Network Topology
 
@@ -39,7 +39,7 @@ The documented investigation environment can be summarized as follows:
 - **Traffic source:** A network traffic file provided for analysis.
 - **Investigation target:** Network activity associated with the TECHNOVA LTD scenario.
 
-No specific IP addresses, routers, switches, servers, or endpoints were identified in the supplied document.
+
 
 ## Tools and Technologies
 
