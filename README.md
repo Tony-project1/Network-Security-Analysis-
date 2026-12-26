@@ -141,13 +141,13 @@ Examine the filtered packets for activity that may require further investigation
 
 The project scenario highlighted limited network visibility as a potential security weakness at TECHNOVA LTD. Appropriate network monitoring helped investigators examine suspicious communications and support incident response.
 
-However, the supplied document  provides sufficient packet-level evidence to confirm:
+However, the supplied document does not  provide sufficient packet-level evidence to confirm:
 
 - Unauthorized access or malicious login activity.
 - A successful cyber attack.
 - Data exfiltration or a customer financial data breach.
 - Malicious DNS requests or confirmed command-and-control communications.
-- Specific malicious IP addresses or compromised devices.
+- Specific malicious IP addresses or compromised devices
 
 The original packet capture and detailed Wireshark results would be required to substantiate such findings.
 
