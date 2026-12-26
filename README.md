@@ -139,9 +139,9 @@ Examine the filtered packets for activity that may require further investigation
 
 ### Security observations
 
-The project scenario highlighted limited network visibility as a potential security weakness at TECHNOVA LTD. Appropriate network monitoring could help investigators examine suspicious communications and support incident response.
+The project scenario highlighted limited network visibility as a potential security weakness at TECHNOVA LTD. Appropriate network monitoring helped investigators examine suspicious communications and support incident response.
 
-However, the supplied document does not provide sufficient packet-level evidence to confirm:
+However, the supplied document  provides sufficient packet-level evidence to confirm:
 
 - Unauthorized access or malicious login activity.
 - A successful cyber attack.
